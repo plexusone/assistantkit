@@ -23,7 +23,7 @@
       
       
       <link rel="icon" href="../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
     
     
       
@@ -31,10 +31,10 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
       
         
-        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
       
       
 
@@ -55,7 +55,7 @@
     
       <link rel="stylesheet" href="https://plexusone.dev/css/plexusone-mkdocs.css">
     
-    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -2306,15 +2306,15 @@
 <h3 id="agent-model-type-changes">Agent Model Type Changes<a class="headerlink" href="#agent-model-type-changes" title="Permanent link">&para;</a></h3>
 <p>The <code>Agent</code> struct is now a type alias to <code>multiagentspec.Agent</code>. The <code>Model</code> field changes from <code>string</code> to the dedicated <code>Model</code> type with predefined constants.</p>
 <p><strong>Before:</strong></p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nx">agent</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="nx">core</span><span class="p">.</span><span class="nx">NewAgent</span><span class="p">(</span><span class="s">"my-agent"</span><span class="p">,</span><span class="w"> </span><span class="s">"Description"</span><span class="p">)</span>
-<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="nx">agent</span><span class="p">.</span><span class="nx">SetModel</span><span class="p">(</span><span class="s">"sonnet"</span><span class="p">)</span>
-<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="nx">agent</span><span class="p">.</span><span class="nx">AddTool</span><span class="p">(</span><span class="s">"Read"</span><span class="p">)</span>
-<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="nx">agent</span><span class="p">.</span><span class="nx">AddTools</span><span class="p">([]</span><span class="kt">string</span><span class="p">{</span><span class="s">"Write"</span><span class="p">,</span><span class="w"> </span><span class="s">"Bash"</span><span class="p">})</span>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nx">agent</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="nx">core</span><span class="p">.</span><span class="nx">NewAgent</span><span class="p">(</span><span class="s">&quot;my-agent&quot;</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;Description&quot;</span><span class="p">)</span>
+<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="nx">agent</span><span class="p">.</span><span class="nx">SetModel</span><span class="p">(</span><span class="s">&quot;sonnet&quot;</span><span class="p">)</span>
+<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="nx">agent</span><span class="p">.</span><span class="nx">AddTool</span><span class="p">(</span><span class="s">&quot;Read&quot;</span><span class="p">)</span>
+<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="nx">agent</span><span class="p">.</span><span class="nx">AddTools</span><span class="p">([]</span><span class="kt">string</span><span class="p">{</span><span class="s">&quot;Write&quot;</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;Bash&quot;</span><span class="p">})</span>
 </code></pre></div>
 <p><strong>After:</strong></p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="nx">agent</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="nx">core</span><span class="p">.</span><span class="nx">NewAgent</span><span class="p">(</span><span class="s">"my-agent"</span><span class="p">,</span><span class="w"> </span><span class="s">"Description"</span><span class="p">).</span>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="nx">agent</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="nx">core</span><span class="p">.</span><span class="nx">NewAgent</span><span class="p">(</span><span class="s">&quot;my-agent&quot;</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;Description&quot;</span><span class="p">).</span>
 <a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="w">    </span><span class="nx">WithModel</span><span class="p">(</span><span class="nx">core</span><span class="p">.</span><span class="nx">ModelSonnet</span><span class="p">).</span>
-<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="w">    </span><span class="nx">WithTools</span><span class="p">(</span><span class="s">"Read"</span><span class="p">,</span><span class="w"> </span><span class="s">"Write"</span><span class="p">,</span><span class="w"> </span><span class="s">"Bash"</span><span class="p">)</span>
+<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="w">    </span><span class="nx">WithTools</span><span class="p">(</span><span class="s">&quot;Read&quot;</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;Write&quot;</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;Bash&quot;</span><span class="p">)</span>
 </code></pre></div>
 <h3 id="kiro-tool-name-changes">Kiro Tool Name Changes<a class="headerlink" href="#kiro-tool-name-changes" title="Permanent link">&para;</a></h3>
 <p>Kiro adapter now uses Kiro's actual tool names (<code>execute_bash</code>, <code>fs_read</code>, <code>fs_write</code>, etc.) instead of shortened aliases (<code>shell</code>, <code>read</code>, <code>write</code>).</p>
@@ -2322,21 +2322,21 @@
 <h3 id="powers-package">Powers Package<a class="headerlink" href="#powers-package" title="Permanent link">&para;</a></h3>
 <p>The new <code>powers</code> package enables generation of Kiro IDE powers (plugin-like packages):</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="kn">import</span><span class="w"> </span><span class="p">(</span>
-<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="w">    </span><span class="nx">powerscore</span><span class="w"> </span><span class="s">"github.com/plexusone/assistantkit/powers/core"</span>
-<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="w">    </span><span class="s">"github.com/plexusone/assistantkit/powers/kiro"</span>
+<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="w">    </span><span class="nx">powerscore</span><span class="w"> </span><span class="s">&quot;github.com/plexusone/assistantkit/powers/core&quot;</span>
+<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="w">    </span><span class="s">&quot;github.com/plexusone/assistantkit/powers/kiro&quot;</span>
 <a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="p">)</span>
 <a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a>
-<a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a><span class="nx">power</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="nx">powerscore</span><span class="p">.</span><span class="nx">NewPower</span><span class="p">(</span><span class="s">"my-power"</span><span class="p">).</span>
-<a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a><span class="w">    </span><span class="nx">WithVersion</span><span class="p">(</span><span class="s">"1.0.0"</span><span class="p">).</span>
-<a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a><span class="w">    </span><span class="nx">AddKeyword</span><span class="p">(</span><span class="s">"productivity"</span><span class="p">).</span>
-<a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a><span class="w">    </span><span class="nx">AddMCPServer</span><span class="p">(</span><span class="s">"server"</span><span class="p">,</span><span class="w"> </span><span class="nx">powerscore</span><span class="p">.</span><span class="nx">MCPServer</span><span class="p">{</span>
-<a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a><span class="w">        </span><span class="nx">Command</span><span class="p">:</span><span class="w"> </span><span class="s">"node"</span><span class="p">,</span>
-<a id="__codelineno-2-11" name="__codelineno-2-11" href="#__codelineno-2-11"></a><span class="w">        </span><span class="nx">Args</span><span class="p">:</span><span class="w">    </span><span class="p">[]</span><span class="kt">string</span><span class="p">{</span><span class="s">"server.js"</span><span class="p">},</span>
+<a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a><span class="nx">power</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="nx">powerscore</span><span class="p">.</span><span class="nx">NewPower</span><span class="p">(</span><span class="s">&quot;my-power&quot;</span><span class="p">).</span>
+<a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a><span class="w">    </span><span class="nx">WithVersion</span><span class="p">(</span><span class="s">&quot;1.0.0&quot;</span><span class="p">).</span>
+<a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a><span class="w">    </span><span class="nx">AddKeyword</span><span class="p">(</span><span class="s">&quot;productivity&quot;</span><span class="p">).</span>
+<a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a><span class="w">    </span><span class="nx">AddMCPServer</span><span class="p">(</span><span class="s">&quot;server&quot;</span><span class="p">,</span><span class="w"> </span><span class="nx">powerscore</span><span class="p">.</span><span class="nx">MCPServer</span><span class="p">{</span>
+<a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a><span class="w">        </span><span class="nx">Command</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;node&quot;</span><span class="p">,</span>
+<a id="__codelineno-2-11" name="__codelineno-2-11" href="#__codelineno-2-11"></a><span class="w">        </span><span class="nx">Args</span><span class="p">:</span><span class="w">    </span><span class="p">[]</span><span class="kt">string</span><span class="p">{</span><span class="s">&quot;server.js&quot;</span><span class="p">},</span>
 <a id="__codelineno-2-12" name="__codelineno-2-12" href="#__codelineno-2-12"></a><span class="w">    </span><span class="p">})</span>
 <a id="__codelineno-2-13" name="__codelineno-2-13" href="#__codelineno-2-13"></a>
 <a id="__codelineno-2-14" name="__codelineno-2-14" href="#__codelineno-2-14"></a><span class="c1">// Generate Kiro power directory</span>
 <a id="__codelineno-2-15" name="__codelineno-2-15" href="#__codelineno-2-15"></a><span class="nx">adapter</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="o">&amp;</span><span class="nx">kiro</span><span class="p">.</span><span class="nx">Adapter</span><span class="p">{}</span>
-<a id="__codelineno-2-16" name="__codelineno-2-16" href="#__codelineno-2-16"></a><span class="nx">adapter</span><span class="p">.</span><span class="nx">GeneratePowerDir</span><span class="p">(</span><span class="nx">power</span><span class="p">,</span><span class="w"> </span><span class="s">"./output"</span><span class="p">)</span>
+<a id="__codelineno-2-16" name="__codelineno-2-16" href="#__codelineno-2-16"></a><span class="nx">adapter</span><span class="p">.</span><span class="nx">GeneratePowerDir</span><span class="p">(</span><span class="nx">power</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;./output&quot;</span><span class="p">)</span>
 </code></pre></div>
 <h3 id="assistantkit-cli">AssistantKit CLI<a class="headerlink" href="#assistantkit-cli" title="Permanent link">&para;</a></h3>
 <p>New <code>assistantkit</code> CLI tool with cobra-based command structure:</p>
@@ -2351,20 +2351,20 @@
 </code></pre></div>
 <h3 id="plugin-generation-library">Plugin Generation Library<a class="headerlink" href="#plugin-generation-library" title="Permanent link">&para;</a></h3>
 <p>The <code>generate</code> package provides programmatic plugin and deployment generation:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="kn">import</span><span class="w"> </span><span class="s">"github.com/plexusone/assistantkit/generate"</span>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="kn">import</span><span class="w"> </span><span class="s">&quot;github.com/plexusone/assistantkit/generate&quot;</span>
 <a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>
 <a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="c1">// Generate plugins for all platforms</span>
-<a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a><span class="nx">results</span><span class="p">,</span><span class="w"> </span><span class="nx">err</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="nx">generate</span><span class="p">.</span><span class="nx">Plugins</span><span class="p">(</span><span class="s">"./spec"</span><span class="p">,</span><span class="w"> </span><span class="s">"./output"</span><span class="p">,</span><span class="w"> </span><span class="p">[]</span><span class="kt">string</span><span class="p">{</span><span class="s">"claude"</span><span class="p">,</span><span class="w"> </span><span class="s">"kiro"</span><span class="p">,</span><span class="w"> </span><span class="s">"gemini"</span><span class="p">})</span>
+<a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a><span class="nx">results</span><span class="p">,</span><span class="w"> </span><span class="nx">err</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="nx">generate</span><span class="p">.</span><span class="nx">Plugins</span><span class="p">(</span><span class="s">&quot;./spec&quot;</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;./output&quot;</span><span class="p">,</span><span class="w"> </span><span class="p">[]</span><span class="kt">string</span><span class="p">{</span><span class="s">&quot;claude&quot;</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;kiro&quot;</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;gemini&quot;</span><span class="p">})</span>
 <a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a>
 <a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a><span class="c1">// Generate deployment artifacts</span>
-<a id="__codelineno-4-7" name="__codelineno-4-7" href="#__codelineno-4-7"></a><span class="nx">results</span><span class="p">,</span><span class="w"> </span><span class="nx">err</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="nx">generate</span><span class="p">.</span><span class="nx">Deployment</span><span class="p">(</span><span class="s">"./agents"</span><span class="p">,</span><span class="w"> </span><span class="s">"deploy.json"</span><span class="p">,</span><span class="w"> </span><span class="s">"./output"</span><span class="p">)</span>
+<a id="__codelineno-4-7" name="__codelineno-4-7" href="#__codelineno-4-7"></a><span class="nx">results</span><span class="p">,</span><span class="w"> </span><span class="nx">err</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="nx">generate</span><span class="p">.</span><span class="nx">Deployment</span><span class="p">(</span><span class="s">&quot;./agents&quot;</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;deploy.json&quot;</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;./output&quot;</span><span class="p">)</span>
 </code></pre></div>
 <h3 id="kiro-skills-adapter">Kiro Skills Adapter<a class="headerlink" href="#kiro-skills-adapter" title="Permanent link">&para;</a></h3>
 <p>Skills can now be generated as Kiro steering files:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="kn">import</span><span class="w"> </span><span class="s">"github.com/plexusone/assistantkit/skills/kiro"</span>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="kn">import</span><span class="w"> </span><span class="s">&quot;github.com/plexusone/assistantkit/skills/kiro&quot;</span>
 <a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a>
 <a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="nx">adapter</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="o">&amp;</span><span class="nx">kiro</span><span class="p">.</span><span class="nx">Adapter</span><span class="p">{}</span>
-<a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a><span class="nx">adapter</span><span class="p">.</span><span class="nx">WriteSkillDir</span><span class="p">(</span><span class="nx">skill</span><span class="p">,</span><span class="w"> </span><span class="s">"./output"</span><span class="p">)</span>
+<a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a><span class="nx">adapter</span><span class="p">.</span><span class="nx">WriteSkillDir</span><span class="p">(</span><span class="nx">skill</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;./output&quot;</span><span class="p">)</span>
 </code></pre></div>
 <h3 id="markdown-skill-format">Markdown Skill Format<a class="headerlink" href="#markdown-skill-format" title="Permanent link">&para;</a></h3>
 <p>Skills can now be defined in markdown with YAML frontmatter, in addition to JSON:</p>
@@ -2533,10 +2533,10 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.sections", "navigation.expand", "navigation.top", "search.highlight", "content.code.copy"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.sections", "navigation.expand", "navigation.top", "search.highlight", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      <script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
       
     
   </body>

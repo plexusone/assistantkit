@@ -23,7 +23,7 @@
       
       
       <link rel="icon" href="../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
     
     
       
@@ -31,10 +31,10 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
       
         
-        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
       
       
 
@@ -55,7 +55,7 @@
     
       <link rel="stylesheet" href="https://plexusone.dev/css/plexusone-mkdocs.css">
     
-    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -2544,15 +2544,15 @@
 </table>
 <h3 id="selfdirectedteam">SelfDirectedTeam<a class="headerlink" href="#selfdirectedteam" title="Permanent link">&para;</a></h3>
 <p>The <code>SelfDirectedTeam</code> wrapper provides helpers for working with self-directed workflows:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kn">import</span><span class="w"> </span><span class="s">"github.com/plexusone/assistantkit/teams/core"</span>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kn">import</span><span class="w"> </span><span class="s">&quot;github.com/plexusone/assistantkit/teams/core&quot;</span>
 <a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>
 <a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="c1">// Create from multi-agent-spec definitions</span>
 <a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="nx">team</span><span class="p">,</span><span class="w"> </span><span class="nx">agents</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="nx">core</span><span class="p">.</span><span class="nx">FromMultiAgentSpec</span><span class="p">(</span><span class="nx">masTeam</span><span class="p">,</span><span class="w"> </span><span class="nx">agentDefs</span><span class="p">)</span>
 <a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>
 <a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="c1">// Check workflow type</span>
-<a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="nx">fmt</span><span class="p">.</span><span class="nx">Println</span><span class="p">(</span><span class="s">"Type:"</span><span class="p">,</span><span class="w"> </span><span class="nx">team</span><span class="p">.</span><span class="nx">WorkflowType</span><span class="p">())</span><span class="w">      </span><span class="c1">// crew, swarm, or council</span>
-<a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a><span class="nx">fmt</span><span class="p">.</span><span class="nx">Println</span><span class="p">(</span><span class="s">"Self-directed:"</span><span class="p">,</span><span class="w"> </span><span class="nx">team</span><span class="p">.</span><span class="nx">IsSelfDirected</span><span class="p">())</span><span class="w"> </span><span class="c1">// true</span>
-<a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a><span class="nx">fmt</span><span class="p">.</span><span class="nx">Println</span><span class="p">(</span><span class="s">"Deterministic:"</span><span class="p">,</span><span class="w"> </span><span class="nx">team</span><span class="p">.</span><span class="nx">IsDeterministic</span><span class="p">())</span><span class="w"> </span><span class="c1">// false</span>
+<a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="nx">fmt</span><span class="p">.</span><span class="nx">Println</span><span class="p">(</span><span class="s">&quot;Type:&quot;</span><span class="p">,</span><span class="w"> </span><span class="nx">team</span><span class="p">.</span><span class="nx">WorkflowType</span><span class="p">())</span><span class="w">      </span><span class="c1">// crew, swarm, or council</span>
+<a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a><span class="nx">fmt</span><span class="p">.</span><span class="nx">Println</span><span class="p">(</span><span class="s">&quot;Self-directed:&quot;</span><span class="p">,</span><span class="w"> </span><span class="nx">team</span><span class="p">.</span><span class="nx">IsSelfDirected</span><span class="p">())</span><span class="w"> </span><span class="c1">// true</span>
+<a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a><span class="nx">fmt</span><span class="p">.</span><span class="nx">Println</span><span class="p">(</span><span class="s">&quot;Deterministic:&quot;</span><span class="p">,</span><span class="w"> </span><span class="nx">team</span><span class="p">.</span><span class="nx">IsDeterministic</span><span class="p">())</span><span class="w"> </span><span class="c1">// false</span>
 <a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>
 <a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a><span class="c1">// Get crew members (for crew workflow)</span>
 <a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a><span class="nx">lead</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="nx">team</span><span class="p">.</span><span class="nx">Lead</span><span class="p">()</span><span class="w">           </span><span class="c1">// Lead agent</span>
@@ -2602,7 +2602,7 @@
 <a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>role: Lead Architect
 <a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>goal: Design system architecture and delegate implementation
 <a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>model: sonnet
-<a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="gu">tools: ["Read", "Grep", "Task"]</span>
+<a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a><span class="gu">tools: [&quot;Read&quot;, &quot;Grep&quot;, &quot;Task&quot;]</span>
 <a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a><span class="gu">---</span>
 <a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a>
 <a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a><span class="gu">## Backstory</span>
@@ -2617,10 +2617,10 @@
 <a id="__codelineno-2-17" name="__codelineno-2-17" href="#__codelineno-2-17"></a>frontend and backend specialists.
 </code></pre></div>
 <p><strong>teammates.json:</strong></p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="p">[</span><span class="s2">"frontend"</span><span class="p">,</span><span class="w"> </span><span class="s2">"backend"</span><span class="p">,</span><span class="w"> </span><span class="s2">"security"</span><span class="p">]</span>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="p">[</span><span class="s2">&quot;frontend&quot;</span><span class="p">,</span><span class="w"> </span><span class="s2">&quot;backend&quot;</span><span class="p">,</span><span class="w"> </span><span class="s2">&quot;security&quot;</span><span class="p">]</span>
 </code></pre></div>
 <h3 id="usage">Usage<a class="headerlink" href="#usage" title="Permanent link">&para;</a></h3>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="kn">import</span><span class="w"> </span><span class="s">"github.com/plexusone/assistantkit/teams/claude"</span>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="kn">import</span><span class="w"> </span><span class="s">&quot;github.com/plexusone/assistantkit/teams/claude&quot;</span>
 <a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>
 <a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="nx">adapter</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="nx">claude</span><span class="p">.</span><span class="nx">NewAdapter</span><span class="p">()</span>
 <a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a><span class="nx">files</span><span class="p">,</span><span class="w"> </span><span class="nx">err</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="nx">adapter</span><span class="p">.</span><span class="nx">Convert</span><span class="p">(</span><span class="nx">selfDirectedTeam</span><span class="p">)</span>
@@ -2630,20 +2630,20 @@
 <a id="__codelineno-4-8" name="__codelineno-4-8" href="#__codelineno-4-8"></a>
 <a id="__codelineno-4-9" name="__codelineno-4-9" href="#__codelineno-4-9"></a><span class="c1">// Write files</span>
 <a id="__codelineno-4-10" name="__codelineno-4-10" href="#__codelineno-4-10"></a><span class="k">for</span><span class="w"> </span><span class="nx">name</span><span class="p">,</span><span class="w"> </span><span class="nx">content</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="k">range</span><span class="w"> </span><span class="nx">files</span><span class="w"> </span><span class="p">{</span>
-<a id="__codelineno-4-11" name="__codelineno-4-11" href="#__codelineno-4-11"></a><span class="w">    </span><span class="nx">os</span><span class="p">.</span><span class="nx">WriteFile</span><span class="p">(</span><span class="nx">filepath</span><span class="p">.</span><span class="nx">Join</span><span class="p">(</span><span class="nx">outputDir</span><span class="p">,</span><span class="w"> </span><span class="nx">name</span><span class="p">),</span><span class="w"> </span><span class="p">[]</span><span class="kt">byte</span><span class="p">(</span><span class="nx">content</span><span class="p">),</span><span class="w"> </span><span class="mo">0644</span><span class="p">)</span>
+<a id="__codelineno-4-11" name="__codelineno-4-11" href="#__codelineno-4-11"></a><span class="w">    </span><span class="nx">os</span><span class="p">.</span><span class="nx">WriteFile</span><span class="p">(</span><span class="nx">filepath</span><span class="p">.</span><span class="nx">Join</span><span class="p">(</span><span class="nx">outputDir</span><span class="p">,</span><span class="w"> </span><span class="nx">name</span><span class="p">),</span><span class="w"> </span><span class="p">[]</span><span class="nb">byte</span><span class="p">(</span><span class="nx">content</span><span class="p">),</span><span class="w"> </span><span class="mo">0644</span><span class="p">)</span>
 <a id="__codelineno-4-12" name="__codelineno-4-12" href="#__codelineno-4-12"></a><span class="p">}</span>
 </code></pre></div>
 <h2 id="teams-generation">Teams Generation<a class="headerlink" href="#teams-generation" title="Permanent link">&para;</a></h2>
 <p>The <code>generate</code> package includes team generation for deployment targets:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="kn">import</span><span class="w"> </span><span class="s">"github.com/plexusone/assistantkit/generate"</span>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="kn">import</span><span class="w"> </span><span class="s">&quot;github.com/plexusone/assistantkit/generate&quot;</span>
 <a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a>
 <a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="nx">result</span><span class="p">,</span><span class="w"> </span><span class="nx">err</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="nx">generate</span><span class="p">.</span><span class="nx">Teams</span><span class="p">(</span><span class="nx">generate</span><span class="p">.</span><span class="nx">TeamsOptions</span><span class="p">{</span>
-<a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a><span class="w">    </span><span class="nx">SpecsDir</span><span class="p">:</span><span class="w"> </span><span class="s">"specs"</span><span class="p">,</span>
-<a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a><span class="w">    </span><span class="nx">Output</span><span class="p">:</span><span class="w">   </span><span class="s">".claude/agents"</span><span class="p">,</span>
-<a id="__codelineno-5-6" name="__codelineno-5-6" href="#__codelineno-5-6"></a><span class="w">    </span><span class="nx">Platform</span><span class="p">:</span><span class="w"> </span><span class="s">"claude-code"</span><span class="p">,</span>
+<a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a><span class="w">    </span><span class="nx">SpecsDir</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;specs&quot;</span><span class="p">,</span>
+<a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a><span class="w">    </span><span class="nx">Output</span><span class="p">:</span><span class="w">   </span><span class="s">&quot;.claude/agents&quot;</span><span class="p">,</span>
+<a id="__codelineno-5-6" name="__codelineno-5-6" href="#__codelineno-5-6"></a><span class="w">    </span><span class="nx">Platform</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;claude-code&quot;</span><span class="p">,</span>
 <a id="__codelineno-5-7" name="__codelineno-5-7" href="#__codelineno-5-7"></a><span class="p">})</span>
 <a id="__codelineno-5-8" name="__codelineno-5-8" href="#__codelineno-5-8"></a>
-<a id="__codelineno-5-9" name="__codelineno-5-9" href="#__codelineno-5-9"></a><span class="nx">fmt</span><span class="p">.</span><span class="nx">Println</span><span class="p">(</span><span class="s">"Generated files:"</span><span class="p">,</span><span class="w"> </span><span class="nx">result</span><span class="p">.</span><span class="nx">Files</span><span class="p">)</span>
+<a id="__codelineno-5-9" name="__codelineno-5-9" href="#__codelineno-5-9"></a><span class="nx">fmt</span><span class="p">.</span><span class="nx">Println</span><span class="p">(</span><span class="s">&quot;Generated files:&quot;</span><span class="p">,</span><span class="w"> </span><span class="nx">result</span><span class="p">.</span><span class="nx">Files</span><span class="p">)</span>
 </code></pre></div>
 <h3 id="supported-platforms">Supported Platforms<a class="headerlink" href="#supported-platforms" title="Permanent link">&para;</a></h3>
 <table>
@@ -2691,30 +2691,30 @@
 <h2 id="example-code-review-council">Example: Code Review Council<a class="headerlink" href="#example-code-review-council" title="Permanent link">&para;</a></h2>
 <p>A council workflow for peer code review:</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="kn">import</span><span class="w"> </span><span class="p">(</span>
-<a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a><span class="w">    </span><span class="s">"github.com/plexusone/assistantkit/teams/core"</span>
-<a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a><span class="w">    </span><span class="s">"github.com/plexusone/assistantkit/teams/claude"</span>
-<a id="__codelineno-6-4" name="__codelineno-6-4" href="#__codelineno-6-4"></a><span class="w">    </span><span class="nx">mas</span><span class="w"> </span><span class="s">"github.com/plexusone/multi-agent-spec/sdk/go"</span>
+<a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a><span class="w">    </span><span class="s">&quot;github.com/plexusone/assistantkit/teams/core&quot;</span>
+<a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a><span class="w">    </span><span class="s">&quot;github.com/plexusone/assistantkit/teams/claude&quot;</span>
+<a id="__codelineno-6-4" name="__codelineno-6-4" href="#__codelineno-6-4"></a><span class="w">    </span><span class="nx">mas</span><span class="w"> </span><span class="s">&quot;github.com/plexusone/multi-agent-spec/sdk/go&quot;</span>
 <a id="__codelineno-6-5" name="__codelineno-6-5" href="#__codelineno-6-5"></a><span class="p">)</span>
 <a id="__codelineno-6-6" name="__codelineno-6-6" href="#__codelineno-6-6"></a>
 <a id="__codelineno-6-7" name="__codelineno-6-7" href="#__codelineno-6-7"></a><span class="c1">// Define agents with roles</span>
-<a id="__codelineno-6-8" name="__codelineno-6-8" href="#__codelineno-6-8"></a><span class="nx">security</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="nx">mas</span><span class="p">.</span><span class="nx">NewAgent</span><span class="p">(</span><span class="s">"security"</span><span class="p">,</span><span class="w"> </span><span class="s">"Security review"</span><span class="p">).</span>
-<a id="__codelineno-6-9" name="__codelineno-6-9" href="#__codelineno-6-9"></a><span class="w">    </span><span class="nx">WithRole</span><span class="p">(</span><span class="s">"Security Analyst"</span><span class="p">).</span>
-<a id="__codelineno-6-10" name="__codelineno-6-10" href="#__codelineno-6-10"></a><span class="w">    </span><span class="nx">WithGoal</span><span class="p">(</span><span class="s">"Find vulnerabilities"</span><span class="p">).</span>
-<a id="__codelineno-6-11" name="__codelineno-6-11" href="#__codelineno-6-11"></a><span class="w">    </span><span class="nx">WithBackstory</span><span class="p">(</span><span class="s">"Expert in OWASP top 10..."</span><span class="p">)</span>
+<a id="__codelineno-6-8" name="__codelineno-6-8" href="#__codelineno-6-8"></a><span class="nx">security</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="nx">mas</span><span class="p">.</span><span class="nx">NewAgent</span><span class="p">(</span><span class="s">&quot;security&quot;</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;Security review&quot;</span><span class="p">).</span>
+<a id="__codelineno-6-9" name="__codelineno-6-9" href="#__codelineno-6-9"></a><span class="w">    </span><span class="nx">WithRole</span><span class="p">(</span><span class="s">&quot;Security Analyst&quot;</span><span class="p">).</span>
+<a id="__codelineno-6-10" name="__codelineno-6-10" href="#__codelineno-6-10"></a><span class="w">    </span><span class="nx">WithGoal</span><span class="p">(</span><span class="s">&quot;Find vulnerabilities&quot;</span><span class="p">).</span>
+<a id="__codelineno-6-11" name="__codelineno-6-11" href="#__codelineno-6-11"></a><span class="w">    </span><span class="nx">WithBackstory</span><span class="p">(</span><span class="s">&quot;Expert in OWASP top 10...&quot;</span><span class="p">)</span>
 <a id="__codelineno-6-12" name="__codelineno-6-12" href="#__codelineno-6-12"></a>
-<a id="__codelineno-6-13" name="__codelineno-6-13" href="#__codelineno-6-13"></a><span class="nx">performance</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="nx">mas</span><span class="p">.</span><span class="nx">NewAgent</span><span class="p">(</span><span class="s">"performance"</span><span class="p">,</span><span class="w"> </span><span class="s">"Performance review"</span><span class="p">).</span>
-<a id="__codelineno-6-14" name="__codelineno-6-14" href="#__codelineno-6-14"></a><span class="w">    </span><span class="nx">WithRole</span><span class="p">(</span><span class="s">"Performance Engineer"</span><span class="p">).</span>
-<a id="__codelineno-6-15" name="__codelineno-6-15" href="#__codelineno-6-15"></a><span class="w">    </span><span class="nx">WithGoal</span><span class="p">(</span><span class="s">"Identify bottlenecks"</span><span class="p">).</span>
-<a id="__codelineno-6-16" name="__codelineno-6-16" href="#__codelineno-6-16"></a><span class="w">    </span><span class="nx">WithBackstory</span><span class="p">(</span><span class="s">"Expert in profiling..."</span><span class="p">)</span>
+<a id="__codelineno-6-13" name="__codelineno-6-13" href="#__codelineno-6-13"></a><span class="nx">performance</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="nx">mas</span><span class="p">.</span><span class="nx">NewAgent</span><span class="p">(</span><span class="s">&quot;performance&quot;</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;Performance review&quot;</span><span class="p">).</span>
+<a id="__codelineno-6-14" name="__codelineno-6-14" href="#__codelineno-6-14"></a><span class="w">    </span><span class="nx">WithRole</span><span class="p">(</span><span class="s">&quot;Performance Engineer&quot;</span><span class="p">).</span>
+<a id="__codelineno-6-15" name="__codelineno-6-15" href="#__codelineno-6-15"></a><span class="w">    </span><span class="nx">WithGoal</span><span class="p">(</span><span class="s">&quot;Identify bottlenecks&quot;</span><span class="p">).</span>
+<a id="__codelineno-6-16" name="__codelineno-6-16" href="#__codelineno-6-16"></a><span class="w">    </span><span class="nx">WithBackstory</span><span class="p">(</span><span class="s">&quot;Expert in profiling...&quot;</span><span class="p">)</span>
 <a id="__codelineno-6-17" name="__codelineno-6-17" href="#__codelineno-6-17"></a>
-<a id="__codelineno-6-18" name="__codelineno-6-18" href="#__codelineno-6-18"></a><span class="nx">maintainability</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="nx">mas</span><span class="p">.</span><span class="nx">NewAgent</span><span class="p">(</span><span class="s">"maintainability"</span><span class="p">,</span><span class="w"> </span><span class="s">"Code quality"</span><span class="p">).</span>
-<a id="__codelineno-6-19" name="__codelineno-6-19" href="#__codelineno-6-19"></a><span class="w">    </span><span class="nx">WithRole</span><span class="p">(</span><span class="s">"Code Quality Specialist"</span><span class="p">).</span>
-<a id="__codelineno-6-20" name="__codelineno-6-20" href="#__codelineno-6-20"></a><span class="w">    </span><span class="nx">WithGoal</span><span class="p">(</span><span class="s">"Ensure maintainability"</span><span class="p">).</span>
-<a id="__codelineno-6-21" name="__codelineno-6-21" href="#__codelineno-6-21"></a><span class="w">    </span><span class="nx">WithBackstory</span><span class="p">(</span><span class="s">"Expert in clean code..."</span><span class="p">)</span>
+<a id="__codelineno-6-18" name="__codelineno-6-18" href="#__codelineno-6-18"></a><span class="nx">maintainability</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="nx">mas</span><span class="p">.</span><span class="nx">NewAgent</span><span class="p">(</span><span class="s">&quot;maintainability&quot;</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;Code quality&quot;</span><span class="p">).</span>
+<a id="__codelineno-6-19" name="__codelineno-6-19" href="#__codelineno-6-19"></a><span class="w">    </span><span class="nx">WithRole</span><span class="p">(</span><span class="s">&quot;Code Quality Specialist&quot;</span><span class="p">).</span>
+<a id="__codelineno-6-20" name="__codelineno-6-20" href="#__codelineno-6-20"></a><span class="w">    </span><span class="nx">WithGoal</span><span class="p">(</span><span class="s">&quot;Ensure maintainability&quot;</span><span class="p">).</span>
+<a id="__codelineno-6-21" name="__codelineno-6-21" href="#__codelineno-6-21"></a><span class="w">    </span><span class="nx">WithBackstory</span><span class="p">(</span><span class="s">&quot;Expert in clean code...&quot;</span><span class="p">)</span>
 <a id="__codelineno-6-22" name="__codelineno-6-22" href="#__codelineno-6-22"></a>
 <a id="__codelineno-6-23" name="__codelineno-6-23" href="#__codelineno-6-23"></a><span class="c1">// Create council team</span>
-<a id="__codelineno-6-24" name="__codelineno-6-24" href="#__codelineno-6-24"></a><span class="nx">team</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="nx">mas</span><span class="p">.</span><span class="nx">NewTeam</span><span class="p">(</span><span class="s">"code-review"</span><span class="p">,</span><span class="w"> </span><span class="s">"1.0.0"</span><span class="p">).</span>
-<a id="__codelineno-6-25" name="__codelineno-6-25" href="#__codelineno-6-25"></a><span class="w">    </span><span class="nx">WithAgents</span><span class="p">(</span><span class="s">"security"</span><span class="p">,</span><span class="w"> </span><span class="s">"performance"</span><span class="p">,</span><span class="w"> </span><span class="s">"maintainability"</span><span class="p">).</span>
+<a id="__codelineno-6-24" name="__codelineno-6-24" href="#__codelineno-6-24"></a><span class="nx">team</span><span class="w"> </span><span class="o">:=</span><span class="w"> </span><span class="nx">mas</span><span class="p">.</span><span class="nx">NewTeam</span><span class="p">(</span><span class="s">&quot;code-review&quot;</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;1.0.0&quot;</span><span class="p">).</span>
+<a id="__codelineno-6-25" name="__codelineno-6-25" href="#__codelineno-6-25"></a><span class="w">    </span><span class="nx">WithAgents</span><span class="p">(</span><span class="s">&quot;security&quot;</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;performance&quot;</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;maintainability&quot;</span><span class="p">).</span>
 <a id="__codelineno-6-26" name="__codelineno-6-26" href="#__codelineno-6-26"></a><span class="w">    </span><span class="nx">WithWorkflow</span><span class="p">(</span><span class="o">&amp;</span><span class="nx">mas</span><span class="p">.</span><span class="nx">Workflow</span><span class="p">{</span><span class="nx">Type</span><span class="p">:</span><span class="w"> </span><span class="nx">mas</span><span class="p">.</span><span class="nx">WorkflowCouncil</span><span class="p">}).</span>
 <a id="__codelineno-6-27" name="__codelineno-6-27" href="#__codelineno-6-27"></a><span class="w">    </span><span class="nx">WithCollaboration</span><span class="p">(</span><span class="o">&amp;</span><span class="nx">mas</span><span class="p">.</span><span class="nx">CollaborationConfig</span><span class="p">{</span>
 <a id="__codelineno-6-28" name="__codelineno-6-28" href="#__codelineno-6-28"></a><span class="w">        </span><span class="nx">Consensus</span><span class="p">:</span><span class="w"> </span><span class="o">&amp;</span><span class="nx">mas</span><span class="p">.</span><span class="nx">ConsensusRules</span><span class="p">{</span>
@@ -2806,10 +2806,10 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.sections", "navigation.expand", "navigation.top", "search.highlight", "content.code.copy"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.sections", "navigation.expand", "navigation.top", "search.highlight", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      <script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
       
     
   </body>
