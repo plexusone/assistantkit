@@ -7,6 +7,23 @@
   "maintainers": ["plexusone"],
   "releases": [
     {
+      "version": "v0.15.1",
+      "date": "2026-12-30",
+      "fixed": [
+        {"description": "`assistantkit validate` accepts a team step that runs a loop instead of an agent, as the multi-agent-spec team schema allows; it checks that the loop exists and reports a step that names both an agent and a loop, or neither", "commit": "4a3a3f7"},
+        {"description": "`requirements.CLIPrompter` keeps one buffered reader across `Confirm` and `Choose` calls, so piped input carrying several answers is no longer dropped", "commit": "4ea396a"}
+      ],
+      "documentation": [
+        {"description": "The Codex `SessionStart` hook example in `docs/assistants/codex.md` runs `assistantkit` from `PATH`, with a note on using the path `command -v assistantkit` prints", "commit": "7dcf208"},
+        {"description": "Removed unused assistant logo images from `docs/`", "commit": "7dcf208"}
+      ],
+      "dependencies": [
+        {"description": "Upgraded `github.com/plexusone/multi-agent-spec` from v0.9.0 to v0.10.0", "commit": "1ef6f5c"},
+        {"description": "Upgraded `github.com/grokify/gogithub` from v0.17.0 to v0.18.0", "commit": "ff6e545"},
+        {"description": "Updated indirect dependencies, including `golang.org/x/oauth2` v0.38.0, `golang.org/x/text` v0.45.0 and `github.com/grokify/mogo` v0.76.1", "commit": "3e8fbbb"}
+      ]
+    },
+    {
       "version": "v0.15.0",
       "date": "2026-08-02",
       "highlights": [
@@ -21,7 +38,7 @@
         {"description": "`publish/github.Client` now wraps `gogithub/clientv1.Client` instead of a raw `*github.Client`; `CreatePR()` returns `*gogithub.PullRequest` instead of `*github.PullRequest`", "commit": "e739f38"}
       ],
       "documentation": [
-        {"description": "Documented the Codex `SessionStart` hook setup in `docs/assistants/codex.md`, including the `~/.codex/config.toml` snippet", "commit": "4ad31a4"},
+        {"description": "Documented the Codex `SessionStart` hook setup in `docs/assistants/codex.md`, including the `~/.codex/config.toml` snippet", "commit": "cb18ae1"},
         {"description": "Updated README shields", "commit": "1c17dae"}
       ],
       "dependencies": [
