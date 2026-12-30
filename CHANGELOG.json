@@ -13,6 +13,9 @@
         {"description": "`assistantkit validate` accepts a team step that runs a loop instead of an agent, as the multi-agent-spec team schema allows; it checks that the loop exists and reports a step that names both an agent and a loop, or neither", "commit": "4a3a3f7"},
         {"description": "`requirements.CLIPrompter` keeps one buffered reader across `Confirm` and `Choose` calls, so piped input carrying several answers is no longer dropped", "commit": "4ea396a"}
       ],
+      "changed": [
+        {"description": "The Kiro plugin generator writes steering files and `README.md` with `0600` permissions, like the other files it generates", "commit": "d606ef0"}
+      ],
       "documentation": [
         {"description": "The Codex `SessionStart` hook example in `docs/assistants/codex.md` runs `assistantkit` from `PATH`, with a note on using the path `command -v assistantkit` prints", "commit": "7dcf208"},
         {"description": "Removed unused assistant logo images from `docs/`", "commit": "7dcf208"}
