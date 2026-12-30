@@ -33,7 +33,7 @@ func TestLoadSourceRepo(t *testing.T) {
 	// Create core-workflow.md
 	workflowFile := filepath.Join(workflowDir, "core-workflow.md")
 	content := []byte("# Test Workflow\n\n## Phase 1\n\nDo something.")
-	if err := os.WriteFile(workflowFile, content, 0644); err != nil {
+	if err := os.WriteFile(workflowFile, content, 0600); err != nil {
 		t.Fatalf("failed to write workflow file: %v", err)
 	}
 

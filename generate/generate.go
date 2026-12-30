@@ -406,7 +406,7 @@ func generateKiroAgentsWithPrefix(dir string, plugin *PluginSpec, skls []*skills
 			prefixedName := prefix + skl.Name
 			path := filepath.Join(steeringDir, prefixedName+".md")
 			content := buildSteeringContent(skl)
-			if err := os.WriteFile(path, []byte(content), 0644); err != nil {
+			if err := os.WriteFile(path, []byte(content), 0600); err != nil {
 				return fmt.Errorf("write steering %s: %w", skl.Name, err)
 			}
 		}
@@ -414,7 +414,7 @@ func generateKiroAgentsWithPrefix(dir string, plugin *PluginSpec, skls []*skills
 
 	// Write README with prefixed names
 	readme := buildKiroAgentsReadmeWithPrefix(plugin, agts, skls, prefix)
-	if err := os.WriteFile(filepath.Join(dir, "README.md"), []byte(readme), 0644); err != nil {
+	if err := os.WriteFile(filepath.Join(dir, "README.md"), []byte(readme), 0600); err != nil {
 		return fmt.Errorf("write README: %w", err)
 	}
 

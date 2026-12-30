@@ -44,7 +44,7 @@ func TestTeams_CrewWorkflow(t *testing.T) {
 	}
 
 	teamData, _ := json.MarshalIndent(team, "", "  ")
-	if err := os.WriteFile(filepath.Join(teamsDir, "test-crew.json"), teamData, 0644); err != nil {
+	if err := os.WriteFile(filepath.Join(teamsDir, "test-crew.json"), teamData, 0600); err != nil {
 		t.Fatalf("Failed to write team file: %v", err)
 	}
 
@@ -62,7 +62,7 @@ goal: Coordinate the team
 
 Lead the team.
 `
-	if err := os.WriteFile(filepath.Join(agentsDir, "lead.md"), []byte(leadAgent), 0644); err != nil {
+	if err := os.WriteFile(filepath.Join(agentsDir, "lead.md"), []byte(leadAgent), 0600); err != nil {
 		t.Fatalf("Failed to write lead agent: %v", err)
 	}
 
@@ -79,7 +79,7 @@ goal: Do specialized work
 
 Do specialized work.
 `
-	if err := os.WriteFile(filepath.Join(agentsDir, "specialist-a.md"), []byte(specialistAgent), 0644); err != nil {
+	if err := os.WriteFile(filepath.Join(agentsDir, "specialist-a.md"), []byte(specialistAgent), 0600); err != nil {
 		t.Fatalf("Failed to write specialist agent: %v", err)
 	}
 
@@ -169,7 +169,7 @@ func TestTeams_SwarmWorkflow(t *testing.T) {
 	}
 
 	teamData, _ := json.MarshalIndent(team, "", "  ")
-	if err := os.WriteFile(filepath.Join(teamsDir, "test-swarm.json"), teamData, 0644); err != nil {
+	if err := os.WriteFile(filepath.Join(teamsDir, "test-swarm.json"), teamData, 0600); err != nil {
 		t.Fatalf("Failed to write team file: %v", err)
 	}
 
@@ -184,7 +184,7 @@ model: haiku
 
 Claim and complete tasks.
 `
-	if err := os.WriteFile(filepath.Join(agentsDir, "worker-1.md"), []byte(worker1), 0644); err != nil {
+	if err := os.WriteFile(filepath.Join(agentsDir, "worker-1.md"), []byte(worker1), 0600); err != nil {
 		t.Fatalf("Failed to write worker-1 agent: %v", err)
 	}
 
@@ -198,7 +198,7 @@ model: haiku
 
 Claim and complete tasks.
 `
-	if err := os.WriteFile(filepath.Join(agentsDir, "worker-2.md"), []byte(worker2), 0644); err != nil {
+	if err := os.WriteFile(filepath.Join(agentsDir, "worker-2.md"), []byte(worker2), 0600); err != nil {
 		t.Fatalf("Failed to write worker-2 agent: %v", err)
 	}
 
@@ -264,7 +264,7 @@ func TestTeams_CouncilWorkflow(t *testing.T) {
 	}
 
 	teamData, _ := json.MarshalIndent(team, "", "  ")
-	if err := os.WriteFile(filepath.Join(teamsDir, "test-council.json"), teamData, 0644); err != nil {
+	if err := os.WriteFile(filepath.Join(teamsDir, "test-council.json"), teamData, 0600); err != nil {
 		t.Fatalf("Failed to write team file: %v", err)
 	}
 
@@ -280,10 +280,10 @@ role: Security Reviewer
 
 Review for security issues.
 `
-	if err := os.WriteFile(filepath.Join(agentsDir, "reviewer-a.md"), []byte(reviewer), 0644); err != nil {
+	if err := os.WriteFile(filepath.Join(agentsDir, "reviewer-a.md"), []byte(reviewer), 0600); err != nil {
 		t.Fatalf("Failed to write reviewer-a agent: %v", err)
 	}
-	if err := os.WriteFile(filepath.Join(agentsDir, "reviewer-b.md"), []byte(reviewer), 0644); err != nil {
+	if err := os.WriteFile(filepath.Join(agentsDir, "reviewer-b.md"), []byte(reviewer), 0600); err != nil {
 		t.Fatalf("Failed to write reviewer-b agent: %v", err)
 	}
 
