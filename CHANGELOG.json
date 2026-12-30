@@ -14,7 +14,8 @@
         {"description": "`requirements.CLIPrompter` keeps one buffered reader across `Confirm` and `Choose` calls, so piped input carrying several answers is no longer dropped", "commit": "4ea396a"}
       ],
       "changed": [
-        {"description": "The Kiro plugin generator writes steering files and `README.md` with `0600` permissions, like the other files it generates", "commit": "d606ef0"}
+        {"description": "The Kiro plugin generator writes steering files and `README.md` with `0600` permissions, like the other files it generates", "commit": "d606ef0"},
+        {"description": "`workflows/core.DefaultFileMode` is `0600`, like `DefaultFileMode` in the other packages, so workflow entry points are written with `0600` permissions", "commit": "51a4bc1"}
       ],
       "documentation": [
         {"description": "The Codex `SessionStart` hook example in `docs/assistants/codex.md` runs `assistantkit` from `PATH`, with a note on using the path `command -v assistantkit` prints", "commit": "7dcf208"},
