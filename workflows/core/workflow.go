@@ -9,7 +9,7 @@ import (
 )
 
 // DefaultFileMode is the default permission for workflow files.
-const DefaultFileMode = 0644
+const DefaultFileMode = 0600
 
 // DefaultDirMode is the default permission for workflow directories.
 const DefaultDirMode = 0755
