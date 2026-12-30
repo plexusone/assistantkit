@@ -69,6 +69,9 @@ timeout = 10
 statusMessage = "Loading Codex commit attribution context"
 ```
 
+If Codex can't find `assistantkit` on its `PATH`, use the full path that
+`command -v assistantkit` prints.
+
 The hook emits a `Generated-with: OpenAI Codex <model>` instruction using the
 `model` field from Codex hook input.
 
