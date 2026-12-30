@@ -302,6 +302,18 @@ func validateTeamsDir(specsDir string, agentMap map[string]*agents.Agent, result
 	var totalPhases int
 	var errorCount int
 
+	// Loops a step may run, by name. A loops/ directory that can't be read
+	// is reported once, and loop steps are then left unchecked.
+	loopNames := make(map[string]bool)
+	lps, loopErr := loadLoops(filepath.Join(specsDir, "loops"))
+	if loopErr != nil {
+		errorCount++
+		result.addError("teams", filepath.Join(specsDir, "loops"), fmt.Sprintf("cannot read loops: %v", loopErr))
+	}
+	for _, lp := range lps {
+		loopNames[lp.Name] = true
+	}
+
 	for _, entry := range entries {
 		if entry.IsDir() || filepath.Ext(entry.Name()) != ".json" {
 			continue
@@ -344,16 +356,29 @@ func validateTeamsDir(specsDir string, agentMap map[string]*agents.Agent, result
 			}
 		}
 
-		// Validate agent references in steps
+		// Validate agent and loop references in steps. A step runs exactly
+		// one agent or one loop (a REAL or VEAL loop in loops/).
 		for _, step := range team.Workflow.Steps {
-			if step.Agent == "" {
+			switch {
+			case step.Agent != "" && step.Loop != "":
 				errorCount++
-				result.addError("teams", path, fmt.Sprintf("step '%s' has no agent", step.Name))
-				continue
-			}
-			if _, ok := agentMap[step.Agent]; !ok {
+				result.addError("teams", path, fmt.Sprintf("step '%s' sets both agent and loop; set one", step.Name))
+			case step.Loop != "":
+				if loopErr != nil {
+					continue // reported once, below the loop
+				}
+				if !loopNames[step.Loop] {
+					errorCount++
+					result.addError("teams", path, fmt.Sprintf("step '%s' references unknown loop: %s", step.Name, step.Loop))
+				}
+			case step.Agent == "":
 				errorCount++
-				result.addError("teams", path, fmt.Sprintf("step '%s' references unknown agent: %s", step.Name, step.Agent))
+				result.addError("teams", path, fmt.Sprintf("step '%s' has no agent or loop", step.Name))
+			default:
+				if _, ok := agentMap[step.Agent]; !ok {
+					errorCount++
+					result.addError("teams", path, fmt.Sprintf("step '%s' references unknown agent: %s", step.Name, step.Agent))
+				}
 			}
 		}
 
