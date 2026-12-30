@@ -239,6 +239,8 @@ Loops can be referenced as steps in team workflows:
 }
 ```
 
+Each step names one `agent` or one `loop`, never both. `assistantkit validate` checks that every named loop exists in `specs/loops/`.
+
 ## Best Practices
 
 1. **Keep checks idempotent** — Running the same check multiple times should produce the same result
